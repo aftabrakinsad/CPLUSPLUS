@@ -41,7 +41,7 @@ int main ()
     Student stu1, stu2 ;
 
     stu1 . student_name = "RAKIN SAD AFTAB";
-    stu1 . student_id = "20-41991-1";
+    stu1 . student_id = "XX-XXXXX-X";
 
 
     cout<<"Student Name : "<<stu1 . student_name<<endl;
@@ -50,7 +50,7 @@ int main ()
 
 
     stu2 . student_name = "HASAN AHMED";
-    stu2 . student_id = "20-41987-1";
+    stu2 . student_id = "XX-XXXXX-X";
 
 
 
